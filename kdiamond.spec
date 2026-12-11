@@ -34,6 +34,7 @@ KDiamond is a three-in-a-row game (much like Bejeweled) for the KDE desktop.
 %{_datadir}/metainfo/org.kde.kdiamond.appdata.xml
 %{_bindir}/kdiamond
 %{_datadir}/knotifications6/kdiamond.notifyrc
+%{_datadir}/config.kcfg/kdiamond.kcfg
 %{_datadir}/applications/org.kde.kdiamond.desktop
 %{_datadir}/kdiamond
 %{_datadir}/knsrcfiles/kdiamond.knsrc
