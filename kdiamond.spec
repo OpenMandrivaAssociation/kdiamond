@@ -16,6 +16,7 @@ Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/kdiamo
 %endif
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(KDEGames6)
+BuildRequires:	cmake(KF6CoreAddons)
 BuildRequires: 	cmake(KF6NotifyConfig)
 BuildRequires:	cmake(KF6Notifications)
 BuildRequires:	cmake(KF6DocTools)
