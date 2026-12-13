@@ -21,6 +21,7 @@ BuildRequires:	cmake(KF6DocTools)
 BuildRequires:	cmake(KF6Crash)
 BuildRequires:	cmake(KF6DBusAddons)
 BuildRequires:	cmake(KF6XmlGui)
+BuildRequires:	cmake(KF6IconThemes)
 
 %rename plasma6-kdiamond
 
