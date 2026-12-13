@@ -14,6 +14,7 @@ Source0:	https://invent.kde.org/games/kdiamond/-/archive/%{gitbranch}/kdiamond-%
 %else
 Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/kdiamond-%{version}.tar.xz
 %endif
+BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(KDEGames6)
 BuildRequires: 	cmake(KF6NotifyConfig)
 BuildRequires:	cmake(KF6Notifications)
@@ -22,6 +23,7 @@ BuildRequires:	cmake(KF6Crash)
 BuildRequires:	cmake(KF6DBusAddons)
 BuildRequires:	cmake(KF6XmlGui)
 BuildRequires:	cmake(KF6IconThemes)
+BuildRequires:	cmake(KF6I18n)
 
 %rename plasma6-kdiamond
 
